@@ -1,3 +1,3 @@
 Welcome to the trust-rust wiki!
 
-Initial diffoscope [report](Initial_report).
+Initial diffoscope [report](initial-report).
